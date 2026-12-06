@@ -7,6 +7,9 @@ import { Footer } from "@/components/footer"
 import { Phone, Mail, MapPin, Clock, MessageCircle, Building2, Send, Instagram } from "lucide-react"
 import { ContactForm } from "@/components/contact-form"
 
+const OFFICIAL_COMPANY_NAME =
+  "BSG EVCİL HAYVAN BAKIM DIŞ TİCARET PAZARLAMA VE SANAYİ LİMİTED ŞİRKETİ"
+
 const content = {
   tr: {
     title: "İLETİŞİM",
@@ -23,7 +26,7 @@ const content = {
     socialMedia: "Sosyal Medya",
     followUs: "Bizi takip edin",
     companyInfo: "Şirket Bilgileri",
-    companyName: "BSG EVCİL HAYVAN BAKIM DIŞ TİCARET PAZARLAMA VE SANAYİ LİMİTED ŞİRKETİ",
+    companyName: OFFICIAL_COMPANY_NAME,
     taxOffice: "Vergi Dairesi",
     taxNumber: "Vergi No",
     mapTitle: "Konum"
@@ -43,7 +46,7 @@ const content = {
     socialMedia: "Social Media",
     followUs: "Follow us",
     companyInfo: "Company Information",
-    companyName: "BSG PET CARE FOREIGN TRADE MARKETING AND INDUSTRY LIMITED COMPANY",
+    companyName: OFFICIAL_COMPANY_NAME,
     taxOffice: "Tax Office",
     taxNumber: "Tax Number",
     mapTitle: "Location"
@@ -179,7 +182,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-bold text-gray-900 mb-2">{t.companyInfo}</h3>
-                    <p className="text-gray-600 text-sm">{t.companyName}</p>
+                    <p className="text-gray-600 text-sm">{`Ticari unvan: ${OFFICIAL_COMPANY_NAME}`}</p>
                   </div>
                 </div>
               </div>

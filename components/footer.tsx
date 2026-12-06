@@ -206,7 +206,7 @@ export function Footer({ locale }: FooterProps) {
           {/* Policy Links */}
           <div className="mt-6 pt-6 border-t border-gray-700">
             <div className="flex flex-wrap justify-center items-center gap-2 text-xs text-gray-400">
-              <span>© 2025 PetFendy.com</span>
+              <span>© 2026 Petfendy – BSG EVCİL HAYVAN BAKIM DIŞ TİCARET PAZARLAMA VE SANAYİ LİMİTED ŞİRKETİ</span>
               <span className="hidden sm:inline">·</span>
               <a href={`/${locale}/gizlilik-politikasi`} className="hover:text-orange-400 transition-colors">{t('privacyPolicy')}</a>
               <span className="hidden sm:inline">·</span>
